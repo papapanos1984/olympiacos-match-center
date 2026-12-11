@@ -1,18 +1,8 @@
 {
-  "updated_at": "2026-12-10T19:50:37.918202Z",
-  "matches": [
-    {
-      "id": "football-401915487",
-      "sport": "football",
-      "competition": "UEFA Europa League",
-      "home": "NK Celje",
-      "away": "Olympiacos",
-      "start": "2026-12-10T17:45:00Z",
-      "channel": null,
-      "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/teams/435/schedule"
-    }
-  ],
+  "updated_at": "2026-12-11T02:01:59.205466Z",
+  "matches": [],
   "warnings": [
+    "No upcoming football fixtures verified from configured feeds; Greek Cup may require an additional source.",
     "Greek basketball league/cup and Greek football cup require additional verified fixture feeds."
   ]
 }
