@@ -1,7 +1,9 @@
 {
-  "updated_at": "2026-12-12T13:42:26.311137Z",
+  "updated_at": "2026-12-12T19:34:51.132265Z",
   "matches": [],
   "warnings": [
+    "Football Greek Super League source unavailable: HTTPError",
+    "Football UEFA Europa League source unavailable: HTTPError",
     "No upcoming football fixtures verified from configured feeds; Greek Cup may require an additional source.",
     "Greek basketball league/cup and Greek football cup require additional verified fixture feeds."
   ]
